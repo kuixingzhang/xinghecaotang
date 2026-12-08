@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "基督教和佛教"
-permalink: /wenji/xinyang/jidujiao-fojiao/
+permalink: /collections/faith/christianity-and-buddhism/
 author_profile: false
 classes: poetry-page
 ---
@@ -66,7 +66,7 @@ classes: poetry-page
 誰道人心堅似鐵  
 風霜雨雪總是恩  
 
-![基督教和佛教](/assets/images/wenji/jidujiao-fojiao.jpg)
+![基督教和佛教](/assets/images/collections/christianity-and-buddhism.jpg)
 
 Christianity and Buddhism
 Christ and Buddha Through the Eyes of a Scholar
@@ -128,5 +128,5 @@ Who says the human heart is harder still than steel?<br>
 Through wind and frost, through rain and snow—God's grace is all we feel.
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/xinyang/">← 返回信仰目錄</a>
+  <a href="/collections/faith/">← 返回信仰目錄</a>
 </p>
