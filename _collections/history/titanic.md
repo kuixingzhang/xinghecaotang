@@ -2,7 +2,7 @@
 layout: single
 title: "三艘船，一場改變世界的海難"
 date: 2026-07-19
-permalink: /wenji/lishi/taitannike/
+permalink: /collecitons/history/titanic/
 author_profile: false
 toc: false
 header:
@@ -24,7 +24,7 @@ header:
 
 同樣的海面，同樣的夜晚，一艘成為災難的主角，一艘留下終身難以擺脫的遺憾，一艘則因無私的救援而永載史冊。
 
-![泰坦尼克號](/assets/images/wenji/taitannike.jpg)
+![泰坦尼克號](/assets/images/collections/titanic.jpg)
 
 **Three Ships, One Disaster That Changed the World**
 Titanic, Californian, and Carpathia
@@ -64,7 +64,7 @@ One carried the burden of a tragedy that might have been mitigated.
 One earned an enduring place in history through selfless rescue.
 
 <div style="text-align:center; margin-top:2em;">
-  <a href="{{ '/wenji/lishi/' | relative_url }}"
+  <a href="{{ '/collections/history/' | relative_url }}"
      class="btn btn--primary">← 回到歷史</a>
 </div>
  
