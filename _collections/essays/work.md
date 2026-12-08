@@ -1,7 +1,7 @@
 ---
 title: "不肯做工，就不可吃飯"
 layout: single
-permalink: /wenji/shehui/zuogong/
+permalink: /collections/essays/work/
 author_profile: false
 classes: wide
 toc: false
@@ -127,8 +127,8 @@ toc: false
 2026年7月18日 · <em>July 18, 2026</em>
 </p>
 
-![不肯做工，就不可吃飯](/assets/images/wenji/zuogong.jpg)
+![不肯做工，就不可吃飯](/assets/images/collections/work.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/shehui/">← 返回社會</a>
+  <a href="/collections/essays/">← 返回社會</a>
 </p>
