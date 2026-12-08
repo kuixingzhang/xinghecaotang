@@ -53,5 +53,5 @@ toc: false
      style="max-width:100%; height:auto;">
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/">← 返回文集</a>
+  <a href="/collections/">← 返回文集</a>
 </p>
