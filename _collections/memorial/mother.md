@@ -1,7 +1,7 @@
 ---
 title: "母親"
 layout: single
-permalink: /wenji/jinian/muqin/
+permalink: /collections/memorial/mother/
 author_profile: false
 classes: wide
 toc: false
@@ -84,10 +84,10 @@ toc: false
 2026年1月13日 · <em>January 13, 2026</em>
 </p>
 
-<img src="/assets/images/wenji/muqin.jpg"
+<img src="/assets/images/collections/mother.jpg"
      alt="母親"
      style="max-width:100%; height:auto;">
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/">← 返回文集</a>
+  <a href="/collections/">← 返回文集</a>
 </p>
