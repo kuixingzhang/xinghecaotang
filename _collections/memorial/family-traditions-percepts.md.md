@@ -1,7 +1,7 @@
 ---
 title: "淺議家風和家訓"
 layout: single
-permalink: /wenji/jinian/jiafengjiaxun/
+permalink: /collections/memorial/family-traditions-percepts/
 author_profile: false
 classes: wide
 toc: false
@@ -277,10 +277,10 @@ toc: false
 May every family become a place where love is learned, character is formed, and hope is passed from one generation to the next.
 </p>
 
-<img src="/assets/images/wenji/jiafengjiaxun.jpg"
+<img src="/assets/images/collections/family-traditions-percepts.jpg"
      alt="淺議家風和家訓"
      style="max-width:100%; height:auto;">
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/">← 返回文集</a>
+  <a href="/collections/">← 返回文集</a>
 </p>
