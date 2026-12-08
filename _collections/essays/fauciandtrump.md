@@ -1,7 +1,7 @@
 ---
 title: "福奇與川普：一段共同歷史的兩個不同畫像"
 layout: single
-permalink: /wenji/shehui/fauciandtrump/
+permalink: /collections/essays/fauciandtrump/
 author_profile: false
 classes: wide
 toc: false
@@ -146,8 +146,8 @@ toc: false
 2026年7月29日 · <em>July 29, 2026</em>
 </p>
 
-![福奇與川普](/assets/images/wenji/fauciandtrump.jpg)
+![福奇與川普](/assets/images/collections/fauciandtrump.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shehui/">← 返回社會</a>
+  <a href="/essays/">← 返回社會</a>
 </p>
