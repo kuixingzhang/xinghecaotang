@@ -1,7 +1,7 @@
 ---
 title: "父親"
 layout: single
-permalink: /wenji/jinian/fuqin/
+permalink: /collections/memorial/father/
 author_profile: false
 classes: wide
 toc: false
@@ -48,7 +48,7 @@ toc: false
 2024年9月14日 · <em>September 14, 2024</em>
 </p>
 
-<img src="/assets/images/wenji/fuqin.jpg"
+<img src="/assets/images/collections/father.jpg"
      alt="父親"
      style="max-width:100%; height:auto;">
 
