@@ -1,7 +1,7 @@
 ---
 title: "對選舉程序的信心是民主制度的基石"
 layout: single
-permalink: /wenji/shehui/voting/
+permalink: /collections/essays/voting/
 author_profile: false
 classes: wide
 toc: false
@@ -103,8 +103,8 @@ toc: false
 2026年8月2日 · <em>August 2, 2026</em>
 </p>
 
-![對選舉程序的信心是民主制度的基石](/assets/images/wenji/voting.jpg)
+![對選舉程序的信心是民主制度的基石](/assets/images/collections/voting.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/shehui/">← 返回社會</a>
+  <a href="/collections/essays/">← 返回社會</a>
 </p>
