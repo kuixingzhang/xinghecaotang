@@ -1,7 +1,7 @@
 ---
 title: "約翰·繆爾步道與迷霧步道"
 layout: single
-permalink: /xinglv/nevadavernal/
+permalink: /travels/nevadavernal/
 author_profile: false
 classes: wide
 toc: false
@@ -44,8 +44,8 @@ toc: false
 2026年7月27日 · <em>July 27, 2026</em>
 </p>
 
-![維納爾瀑布](/assets/images/xinglv/vernal.jpg)
+![維納爾瀑布](/assets/images/travels/vernal.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/xinglv/">← 返回行旅</a>
+  <a href="/travels/">← 返回行旅</a>
 </p>
