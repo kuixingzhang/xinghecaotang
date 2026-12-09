@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "飄蓬"
-permalink: /shigao/piaopeng/
+permalink: /poetry/piaopeng/
 author_profile: false
 classes: poetry-page
 ---
@@ -77,5 +77,5 @@ Drifting thistledown... and homeward still we fly.
 
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
