@@ -5,7 +5,7 @@ permalink: /collections/essays/
 author_profile: false
 ---
 
-<h1>社會</h1>
+<h1>隨筆</h1>
 
 <div class="poetry-grid">
   <a href="/collections/essays/voting/">對選舉程序的信心是民主制度的基石</a>
