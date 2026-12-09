@@ -11,19 +11,19 @@ author_profile: false
 
 <div class="home-sections">
 
-  <a href="/wenji/" class="section-card">
+  <a href="/collections/" class="section-card">
     <h2>文集</h2>
     <div class="card-line"></div>
     <div class="card-subtitle">Writings</div>
   </a>
 
-  <a href="/xinglv/" class="section-card">
+  <a href="/travels/" class="section-card">
     <h2>行旅</h2>
     <div class="card-line"></div>
     <div class="card-subtitle">Travels</div>
   </a>
 
-  <a href="/shigao/" class="section-card">
+  <a href="/poetry/" class="section-card">
     <h2>詩稿</h2>
     <div class="card-line"></div>
     <div class="card-subtitle">Poetry</div>
