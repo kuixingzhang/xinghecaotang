@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "文丞相"
-permalink: /shigao/wenchengxiang/
+permalink: /poetry/wenchengxiang/
 author_profile: false
 classes: poetry-page
 ---
@@ -29,5 +29,5 @@ Though kingdom fell and life was gone,<br>
 Your righteous spirit still lives on.<br>
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
