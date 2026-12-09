@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "明志"
-permalink: /shigao/mingzhi/
+permalink: /poetry/mingzhi/
 author_profile: false
 classes: poetry-page
 ---
@@ -29,5 +29,5 @@ One steadfast star still leads me home.<br>
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
