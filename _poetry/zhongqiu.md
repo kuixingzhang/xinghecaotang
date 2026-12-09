@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "中秋"
-permalink: /shigao/zhongqiu/
+permalink: /poetry/zhongqiu/
 author_profile: false
 classes: poetry-page
 ---
@@ -38,5 +38,5 @@ One moon still binds us, heart to faithful heart.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
