@@ -106,5 +106,5 @@ toc: false
 ![對選舉程序的信心是民主制度的基石](/assets/images/collections/voting.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/collections/essays/">← 返回社會</a>
+  <a href="/collections/essays/">← 返回隨筆</a>
 </p>
