@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "少年狂"
-permalink: /shigao/shaoniankuang/
+permalink: /poetry/shaoniankuang/
 author_profile: false
 classes: poetry-page
 ---
@@ -29,5 +29,5 @@ The children only laugh and play,<br>
 My soul is home though far away.<br>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
