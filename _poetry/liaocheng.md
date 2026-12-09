@@ -1,7 +1,7 @@
 ---
 classes: poetry-page
 layout: single
-permalink: /shigao/liaocheng/
+permalink: /poetry/liaocheng/
 title: 同窗聚會於聊城並觀光岳樓及七賢祠
 ---
 ## 同窗聚會於聊城並觀光岳樓及七賢祠
@@ -58,5 +58,5 @@ My heart still walks beside those ancient streams.
 
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
