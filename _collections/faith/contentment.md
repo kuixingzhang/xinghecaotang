@@ -1,7 +1,7 @@
 ---
 title: "知足"
 layout: single
-permalink: /wenji//xinyang/zhizu/
+permalink: /collections/faith/zhizu/
 author_profile: false
 classes: wide
 toc: false
@@ -64,8 +64,8 @@ Contentment
   en="Looking back, I still remember the saying on my uncle's wall: 'While others ride horses, I ride a donkey; behind me there is someone pushing a cart.' It taught contentment through comparison, finding comfort in the fact that someone else had less. The contentment Christ gives is altogether different. It does not rest on comparing ourselves with others, but on possessing the One who created the world, entered the world, and overcame the world. Those who have found Christ need not possess the whole world, for they have already found its true meaning. Nor must they continue searching for the answer to life, for that answer is found in Him. Such contentment is not reluctant resignation, but the peace that comes from knowing the truth, and the joy that Christ gives—a joy that no one can take away."
 %}
 
-![知足](/assets/images/wenji/zhizu.jpg)
+![知足](/assets/images/collectoins/contentment.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/xinyang/">← 返回信仰</a>
+  <a href="/collections/faith/">← 返回信仰</a>
 </p>
