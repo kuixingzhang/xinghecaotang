@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "感懷"
-permalink: /shigao/ganhuai/
+permalink: /poetry/ganhuai/
 author_profile: false
 classes: poetry-page
 ---
@@ -59,5 +59,5 @@ Love lingers on—and leads me there.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
