@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "信仰"
-permalink: /wenji/xinyang/
+permalink: /collections/faith/
 author_profile: false
 ---
 
