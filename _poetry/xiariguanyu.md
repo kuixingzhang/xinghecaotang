@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "夏日觀雨"
-permalink: /shigao/xiariguanyu/
+permalink: /poetry/xiariguanyu/
 author_profile: false
 classes: poetry-page
 ---
@@ -33,5 +33,5 @@ The restless world still boils with noise and strife—<br>
 Who knew the desert blooms with altered life?<br>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
