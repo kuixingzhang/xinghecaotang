@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "江城子"
-permalink: /shigao/jiangchengzi/
+permalink: /poetry/jiangchengzi/
 author_profile: false
 classes: poetry-page
 ---
@@ -44,6 +44,6 @@ Our friendship never leaves.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
  
