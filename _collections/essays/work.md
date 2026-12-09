@@ -130,5 +130,5 @@ toc: false
 ![不肯做工，就不可吃飯](/assets/images/collections/work.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/collections/essays/">← 返回社會</a>
+  <a href="/collections/essays/">← 返回隨筆</a>
 </p>
