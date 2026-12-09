@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "佳人"
-permalink: /shigao/jiaren/
+permalink: /poetry/jiaren/
 author_profile: false
 classes: poetry-page
 ---
@@ -20,5 +20,5 @@ The seekers after wealth and fame,<br>
 Were swept away by passion's flame.<br>
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
