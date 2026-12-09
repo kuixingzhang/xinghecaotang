@@ -45,8 +45,8 @@ author_profile: false
   <a href="/poetry/wenchengxiang/">文丞相</a>
   <a href="/poetry/kongfuzi/">孔夫子</a>
   <a href="/poetry/xiangzhi/">相知</a>
-  <a href="/shigao/jiaren/">佳人</a>
-  <a href="/shigao/haoqi/">豪氣</a>
-  <a href="/shigao/woyishizhi/">我已識之</a>
+  <a href="/poetry/jiaren/">佳人</a>
+  <a href="/poetry/haoqi/">豪氣</a>
+  <a href="/poetry/woyishizhi/">我已識之</a>
 </div>
  
