@@ -1,7 +1,7 @@
 ---
 layout: single
 title: ""
-permalink: /shigao/youni/
+permalink: /poetry/youni/
 auth有你or_profile: false
 classes: poetry-page
 ---
@@ -75,5 +75,5 @@ Fill my life with living communion.
 
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
