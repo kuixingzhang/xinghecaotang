@@ -109,10 +109,10 @@ defaults:
       layout: single
       author_profile: false
 
-  # _shigao
+  # _poetry
   - scope:
       path: ""
-      type: shigao
+      type: poetry
     values:
       layout: single
       author_profile: false
