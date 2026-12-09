@@ -1,7 +1,7 @@
 ---
 title: "忠誠的代價——盧塞恩獅子紀念碑"
 layout: single
-permalink: /xinglv/shizi/
+permalink: /travels/lion-monument/
 author_profile: false
 classes: wide
 toc: false
@@ -77,7 +77,7 @@ toc: false
 2026年5月6日 · <em>May 6, 2026</em>
 </p>
 
-![瑞士盧塞恩獅子紀念碑](/assets/images/xinglv/shizi.jpg)
+![瑞士盧塞恩獅子紀念碑](/assets/images/travels/lion-monument.jpg)
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/xinglv/">← 返回行旅</a>
+  <a href="/travels/">← 返回行旅</a>
 </p>
