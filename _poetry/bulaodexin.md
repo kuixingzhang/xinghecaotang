@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "不老的心"
-permalink: /shigao/bulaodexin/
+permalink: /poetry/bulaodexin/
 author_profile: false
 classes: poetry-page
 ---
@@ -67,5 +67,5 @@ Has always led my waiting heart to you.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
