@@ -37,13 +37,13 @@ collections:
     output: true
     permalink: /shigao/:name/
 
-  wenji:
+  collections:
     output: true
-    permalink: /wenji/:name/
+    permalink: /collections/:name/
 
-  xinglv:
+  travels:
     output: true
-    permalink: /xinglv/:name/
+    permalink: /travels/:name/
     
 include:
   - _pages
@@ -117,18 +117,18 @@ defaults:
       layout: single
       author_profile: false
 
-  # _wenji
+  # _collections
   - scope:
       path: ""
-      type: wenji
+      type: collections
     values:
       layout: single
       author_profile: false
 
-  # _xinglv
+  # _travels
   - scope:
       path: ""
-      type: xinglv
+      type: travels
     values:
       layout: single
       author_profile: false
