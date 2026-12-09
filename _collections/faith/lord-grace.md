@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "主恩頌"
-permalink: /wenji/xinyang/zhuensong/
+permalink: /collections/faith/lord-grace/
 author_profile: false
 classes: poetry-page
 ---
@@ -48,7 +48,7 @@ classes: poetry-page
 萬有效力　恭聽主令　信道而行　便有餘慶  
 奇異恩典　主愛無限　配的世界　同聲頌讚  
 
-![主恩頌](/assets/images/wenji/zhuensong.jpg)
+![主恩頌](/assets/images/collections/lord-grace.jpg)
 
 <h3>A Hymn to the Lord's Grace</h3>
 <div class="english-poem">
@@ -166,5 +166,5 @@ Give endless praise unto the King of kings.<br>
 <br>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/xinyang/">← 返回信仰目錄</a>
+  <a href="/collectoins/faith/">← 返回信仰目錄</a>
 </p>
