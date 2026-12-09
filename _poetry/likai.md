@@ -1,10 +1,10 @@
 ---
 layout: single
 title: "你何曾離開過我"
-permalink: /shigao/likai/
+permalink: /poetry/likai/
 author_profile: false
 classes: poetry-page
----
+---/
 ## 你何曾離開過我
 
 少年時我曾質疑，為什麼不讓我家富足，  
@@ -67,5 +67,5 @@ Before I ever called Your name,<br>
 You were always where You are.<br>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
