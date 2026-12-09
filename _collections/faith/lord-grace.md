@@ -166,5 +166,5 @@ Give endless praise unto the King of kings.<br>
 <br>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/collectoins/faith/">← 返回信仰目錄</a>
+  <a href="/collections/faith/">← 返回信仰目錄</a>
 </p>
