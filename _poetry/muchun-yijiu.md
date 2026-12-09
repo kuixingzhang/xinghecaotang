@@ -2,7 +2,7 @@
 layout: single
 title: "暮春憶舊"
 date: 2026-05-25
-permalink: /shigao/muchun-yijiu/
+permalink: /poetry/muchun-yijiu/
 classes: poetry-page
 ---
 
@@ -41,5 +41,5 @@ For every falling blossom is a friend I've always known.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
