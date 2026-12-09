@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "寒秋"
-permalink: /shigao/hanqiu/
+permalink: /poetry/hanqiu/
 author_profile: false
 classes: poetry-page
 ---
@@ -43,5 +43,5 @@ The evening tide draws my homeland nigh.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
