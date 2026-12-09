@@ -2,7 +2,7 @@
 layout: single
 title: "柳絮"
 date: 2024-05-12
-permalink: /shigao/liuxu/
+permalink: /poetry/liuxu/
 classes: poetry-page
 ---
 ## 柳絮
@@ -45,5 +45,5 @@ now settle softly into quiet haze.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
