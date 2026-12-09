@@ -19,7 +19,7 @@ collections:
   - name: "poetry"
     label: "詩稿"
     label_singular: "詩稿"
-    folder: "_shigao"
+    folder: "_poetry"
     create: true
     delete: true
 
@@ -51,7 +51,7 @@ collections:
         name: "permalink"
         widget: "string"
         required: false
-        hint: "例如：/shigao/suimohuaixiang/"
+        hint: "例如：/poetry/suimohuaixiang/"
 
       - label: "作者資料"
         name: "author_profile"
