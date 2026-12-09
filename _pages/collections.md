@@ -24,8 +24,8 @@ author_profile: false
     <div class="category-en">History</div>
   </a>
 
-  <a class="essay-category-card" href="/collections/essay/">
-    <h2>社會</h2>
+  <a class="essay-category-card" href="/collections/essays/">
+    <h2>隨筆</h2>
     <div class="category-en">Commentary</div>
   </a>
 
