@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "我已識之"
-permalink: /shigao/woyishizhi/
+permalink: /poetry/woyishizhi/
 author_profile: false
 classes: poetry-page
 ---
@@ -255,5 +255,5 @@ By Andy Rooney/草堂主人
 ![我已識之](/assets/images/poetry/woyishizhi.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
