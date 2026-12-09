@@ -89,10 +89,10 @@ collections:
   # 文集
   # =====================================
 
-  - name: "wenji"
+  - name: "collections"
     label: "文集"
     label_singular: "文章"
-    folder: "_wenji"
+    folder: "_collections"
     create: true
     delete: true
 
@@ -131,13 +131,13 @@ collections:
         widget: "select"
         options:
           - label: "紀念"
-            value: "jinian"
+            value: "memorial"
           - label: "信仰"
-            value: "xinyang"
+            value: "faith"
           - label: "歷史"
-            value: "lishi"
-          - label: "社會"
-            value: "shehui"
+            value: "history"
+          - label: "隨筆"
+            value: "essay"
 
       - label: "寫作日期"
         name: "date"
