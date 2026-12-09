@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "聖誕頌"
-permalink: /wenji/xinyang/shengdansong/
+permalink: /collections/faith/christmas-hymn/
 author_profile: false
 classes: poetry-page
 ---
@@ -34,7 +34,7 @@ classes: poetry-page
 筵宴豐盛無窮盡，靠主得稱神後裔。  
 天地已然被更新，生命之道永不易。  
 
-![聖誕頌](/assets/images/wenji/shengdansong.jpg)
+![聖誕頌](/assets/images/collections/christmas-hymn.jpg)
 
 <h3>The Eternal Word</h3>
 
@@ -90,5 +90,5 @@ The heavens and the earth are made anew,<br>
 The Word of Life forever shall endure.<br>
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/xinyang/">← 返回信仰目錄</a>
+  <a href="/collections/faith/">← 返回信仰目錄</a>
 </p>
