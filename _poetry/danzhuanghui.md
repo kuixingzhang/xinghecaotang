@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "丹莊會"
-permalink: /shigao/danzhuanghui/
+permalink: /poetry/danzhuanghui/
 author_profile: false
 ---
 ## 丹莊會
@@ -61,5 +61,5 @@ May every journey find this road.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
