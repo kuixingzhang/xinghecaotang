@@ -1,7 +1,7 @@
 ---
 title: "知足"
 layout: single
-permalink: /collections/faith/zhizu/
+permalink: /collections/faith/contentment/
 author_profile: false
 classes: wide
 toc: false
