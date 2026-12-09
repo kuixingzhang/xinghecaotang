@@ -1,7 +1,7 @@
 ---
 title: "不是倚靠勢力，不是倚靠才能"
 layout: single
-permalink: /wenji/xinyang/shendeling/
+permalink: /collections/faith/spirit/
 author_profile: false
 classes: wide
 toc: false
@@ -35,9 +35,9 @@ toc: false
 %}
 
 <p class="essay-image">
-  <img src="/assets/images/wenji/shendeling.jpg" alt="不是倚靠勢力，不是倚靠才能">
+  <img src="/assets/images/collections/spirit.jpg" alt="不是倚靠勢力，不是倚靠才能">
 </p>
 
 <p style="margin-top:3rem;text-align:center;">
-<a href="/wenji/xinyang/">← 返回信仰</a>
+<a href="/collections/faith/">← 返回信仰</a>
 </p>
