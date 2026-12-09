@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "豪氣"
-permalink: /shigao/haoqi/
+permalink: /poetry/haoqi/
 author_profile: false
 classes: poetry-page
 ---
@@ -30,5 +30,5 @@ The hero's heart still burns in me;<br>
 Through heaven and earth my soul walks free.<br>
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
