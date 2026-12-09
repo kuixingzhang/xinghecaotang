@@ -2,7 +2,7 @@
 layout: single
 title: "水鄉"
 date: 2024-05-07
-permalink: /shigao/shuixiang/
+permalink: /poetry/shuixiang/
 ---
 ## 水鄉
 
@@ -46,5 +46,5 @@ yet home is where my own still welcome me.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
