@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "相知"
-permalink: /shigao/xiangzhi/
+permalink: /poetry/xiangzhi/
 author_profile: false
 classes: poetry-page
 ---
@@ -21,5 +21,5 @@ Kindred souls need little to explain;<br>
 One knowing smile sets all things plain.<br>
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
