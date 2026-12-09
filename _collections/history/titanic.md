@@ -2,7 +2,7 @@
 layout: single
 title: "三艘船，一場改變世界的海難"
 date: 2026-07-19
-permalink: /collecitons/history/titanic/
+permalink: /collections/history/titanic/
 author_profile: false
 toc: false
 ---
