@@ -10,7 +10,7 @@ author_profile: false
 <div class="poetry-grid">
   <a href="/collections/collections/mother/">母親</a>
   <a href="/collections/collections/father/">父親</a>
-  <a href="/collections/collections/traditions-perceps/">淺議家風和家訓</a>
+  <a href="/collections/collections/family-traditions-percepts/">淺議家風和家訓</a>
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
