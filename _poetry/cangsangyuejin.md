@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "滄桑閱盡"
-permalink: /shigao/cangsangyuejin/
+permalink: /poetry/cangsangyuejin/
 author_profile: false
 classes: poetry-page
 ---
@@ -26,5 +26,5 @@ In but a passing time and place?<br>
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
