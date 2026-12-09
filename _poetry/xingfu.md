@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "曾以為幸福只在遠處"
-permalink: /shigao/xingfu/
+permalink: /poetry/xingfu/
 author_profile: false
 classes: poetry-page
 ---
@@ -68,5 +68,5 @@ You had been watching all along.<br>
 
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
