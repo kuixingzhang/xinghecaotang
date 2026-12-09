@@ -1,7 +1,7 @@
 ---
 title: "湖畔的石頭史詩──西庸古堡"
 layout: single
-permalink: /xinglv/xiyonggubao/
+permalink: /travels/chillon-castle/
 author_profile: false
 classes: wide
 toc: false
@@ -68,10 +68,10 @@ toc: false
 2026年5月7日 · <em>May 7, 2026</em>
 </p>
 
-<img src="/assets/images/xinglv/xiyonggubao.jpg"
+<img src="/assets/images/travels/chillon-castle.jpg"
      alt="西庸古堡"
      style="max-width:100%; height:auto;">
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/xinglv/">← 返回行旅</a>
+  <a href="/travels/">← 返回行旅</a>
 </p>
