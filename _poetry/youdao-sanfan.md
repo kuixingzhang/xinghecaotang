@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "浪淘沙 · 又到三藩"
-permalink: /shigao/youdao-sanfan/
+permalink: /poetry/youdao-sanfan/
 author_profile: false
 classes: poetry-page
 ---
@@ -41,5 +41,5 @@ The river flows, and leaves no yesterday here.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
