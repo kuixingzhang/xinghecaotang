@@ -1,7 +1,7 @@
 ---
 title: "優勝美地瀑布"
 layout: single
-permalink: /xinglv/yosemite2/
+permalink: /travels/yosemite2/
 author_profile: false
 classes: wide
 toc: false
@@ -18,7 +18,7 @@ toc: false
   en="Yosemite Falls possesses a beauty beyond description. Each spring, as the snowfields of the Sierra Nevada begin to melt, immense torrents plunge from towering granite cliffs with the roar of thunder, echoing throughout the valley. Sheer rock walls rise on either side, snow still crowns the summits, evergreen forests cloak the mountainsides, and drifting mist transforms the landscape into what seems an earthly paradise."
 %}
 
-![優勝美地瀑布](/assets/images/xinglv/yosemite21.jpg)
+![優勝美地瀑布](/assets/images/travels/yosemite21.jpg)
 
 {% include xinghe/paragraph.html
   zh="自谷底出發，單程約五點八公里，海拔上升八百餘米，歷經數小時攀登，方得登臨山頂，一睹瀑布源頭。山路多由亂石鋪就，崎嶇陡峭，蜿蜒於松林與巨岩之間；途中偶有清泉自石縫流出，潤澤山徑，令人頓覺心曠神怡。"
@@ -53,8 +53,8 @@ toc: false
 <p class="essay-date">
 2026年5月15日 · <em>May 15, 2026</em>
 </p>
-![優勝美地瀑布步道](/assets/images/xinglv/yosemite22.jpg)
+![優勝美地瀑布步道](/assets/images/travels/yosemite22.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/xinglv/">← 返回行旅</a>
+  <a href="/travels/">← 返回行旅</a>
 </p>
