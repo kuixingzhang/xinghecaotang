@@ -2,7 +2,7 @@
 layout: single
 title: "別故鄉"
 date: 2026-01-17
-permalink: /shigao/bieguxiang/
+permalink: /poetry/bieguxiang/
 author_profile: false
 classes: poetry-page
 ---
@@ -55,5 +55,5 @@ Like drifting clouds, I fade beyond your sight.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
