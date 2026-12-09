@@ -1,7 +1,7 @@
 --- 
 title: "論神的絕對性與人的相對性" 
 layout: single 
-permalink: /wenji/xinyang/relativity/ 
+permalink: /collections/faith/relativity/ 
 author_profile: false 
 classes: wide 
 toc: false 
@@ -68,7 +68,7 @@ en="True freedom may lie in the courage to acknowledge an absolute frame of refe
 <p class="essay-date">
 2026年8月9日 · <em>August 9, 2026</em>
 </p>
-![論神的絕對性與人的相對性](/assets/images/wenji/relativity.jpg)
+![論神的絕對性與人的相對性](/assets/images/collections/relativity.jpg)
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/wenji/xinyang/">← 返回信仰</a>
+  <a href="/collections/faith/">← 返回信仰</a>
 </p>
