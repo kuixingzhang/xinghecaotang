@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "長歌行"
-permalink: /shigao/changgexing/
+permalink: /poetry/changgexing/
 author_profile: false
 classes: poetry-page
 ---
@@ -155,5 +155,5 @@ A thousand roads were made for all to roam;<br>
 But which one leads me back to my own home?
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
