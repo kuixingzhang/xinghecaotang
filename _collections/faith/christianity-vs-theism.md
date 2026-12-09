@@ -1,7 +1,7 @@
 ---
 title: "基督教和無神論的世界觀"
 layout: single
-permalink: /wenji/xinyang/shijieguan/
+permalink: /collections/faith/christianity-vs-theism/
 author_profile: false
 classes: wide
 toc: false
@@ -75,10 +75,10 @@ toc: false
 %}
 
 <p class="essay-image">
-  <img src="/assets/images/wenji/shijieguan.jpg" alt="基督教和無神論的世界觀">
+  <img src="/assets/images/collections/christianity-vs-theism.jpg" alt="基督教和無神論的世界觀">
 </p>
 
 <p style="margin-top:3rem;text-align:center;">
-<a href="/wenji/xinyang/">← 返回信仰</a>
+<a href="/collections/faith/">← 返回信仰</a>
 </p>
 
