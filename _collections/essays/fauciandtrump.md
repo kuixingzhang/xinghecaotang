@@ -149,5 +149,6 @@ toc: false
 ![福奇與川普](/assets/images/collections/fauciandtrump.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/essays/">← 返回隨筆</a>
+  <a href="/collections/essays/">← 返回隨筆</a>
 </p>
+
