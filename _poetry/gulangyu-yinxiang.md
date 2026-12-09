@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "鼓浪嶼印象"
-permalink: /shigao/gulangyu-yinxiang/
+permalink: /poetry/gulangyu-yinxiang/
 classes: poetry-page
 ---
 ## 鼓浪嶼印象
@@ -59,5 +59,5 @@ When shall I call my homeland mine once more?
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
