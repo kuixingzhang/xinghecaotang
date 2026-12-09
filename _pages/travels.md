@@ -1,7 +1,7 @@
 ---
 layout: single
 title: ""
-permalink: /collections/travels/
+permalink: /travels/
 author_profile: false
 ---
 
