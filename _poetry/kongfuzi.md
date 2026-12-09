@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "孔夫子"
-permalink: /shigao/kongfuzi/
+permalink: /poetry/kongfuzi/
 author_profile: false
 classes: poetry-page
 ---
@@ -21,5 +21,5 @@ Though righteousness may strive in vain,<br>
 The Way grows dim, yet songs remain.<br>
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
