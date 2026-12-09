@@ -1,7 +1,7 @@
 ---
 title: "阿爾卑斯山之巔──少女峰"
 layout: single
-permalink: /xinglv/shaonvfeng/
+permalink: /travels/jungfrau/
 author_profile: false
 classes: wide
 toc: false
@@ -107,14 +107,14 @@ toc: false
 2026年5月7日 · <em>May 7, 2026</em>
 </p>
 
-<img src="/assets/images/xinglv/shaonvfeng1.jpg"
+<img src="/assets/images/travels/jungfrau1.jpg"
      alt="少女峰"
      style="max-width:100%; height:auto;">
 
-<img src="/assets/images/xinglv/shaonvfeng2.jpg"
+<img src="/assets/images/travels/jungfrau2.jpg"
      alt="少女峰"
      style="max-width:100%; height:auto;">
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/xinglv/">← 返回行旅</a>
+  <a href="/travels/">← 返回行旅</a>
 </p>
