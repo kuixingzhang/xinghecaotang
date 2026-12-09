@@ -1,7 +1,7 @@
 ---
-layout: single望眼
+layout: single
 title: ""
-permalink: /shigao/wangyan/
+permalink: /poetry/wangyan/
 author_profile: false
 classes: poetry-page
 ---
@@ -67,5 +67,5 @@ Because You love me as I stand,<br>
 I'll place each day within Your hand.<br>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
