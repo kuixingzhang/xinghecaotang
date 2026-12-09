@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "2022 神州大會有感"
-permalink: /shigao/2022-shenzhou-dahui/
+permalink: /poetry/2022-shenzhou-dahui/
 author_profile: false
 classes: poetry-page
 ---
@@ -33,5 +33,5 @@ While every honest voice is slowly drowned.
 
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
