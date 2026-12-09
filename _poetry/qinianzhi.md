@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "山醫七年制畢業十六週年誌兼懷濟南"
-permalink: /shigao/qinianzhi/
+permalink: /poetry/qinianzhi/
 author_profile: false
 classes: poetry-page
 ---
@@ -87,5 +87,5 @@ I'll seek my native hills in quiet peace.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
