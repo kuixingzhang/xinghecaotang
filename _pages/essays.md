@@ -1,7 +1,7 @@
 ---
 layout: single
 title: ""
-permalink: /wenji/essays/
+permalink: /collections/essays/
 author_profile: false
 ---
 
