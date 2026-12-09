@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "優勝美地之內華達瀑布"
-permalink: /shigao/youshengmeidi1/
+permalink: /poetry/youshengmeidi1/
 author_profile: false
 classes: poetry-page
 ---
@@ -41,5 +41,5 @@ Then from the cliffs a leaping torrent bursts in dazzling flight,<br>
 A thousand feet it thunders down from heaven's vast domain.<br>
 </div>
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿</a>
+  <a href="/poetry/">← 返回詩稿</a>
 </p>
