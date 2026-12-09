@@ -1,8 +1,8 @@
 ---
 layout: single
 title: ""
-permalink: /xinglv/
-collection: xinglv
+permalink: /travels/
+collection: travels
 author_profile: false
 ---
 
