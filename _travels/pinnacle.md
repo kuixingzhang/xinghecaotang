@@ -1,7 +1,7 @@
 ---
 title: "尖峰——一座遷徙三百公里的火山"
 layout: single
-permalink: /xinglv/pinnacle/
+permalink: /travels/pinnacle/
 author_profile: false
 classes: wide
 toc: false
@@ -105,10 +105,10 @@ toc: false
 2026年9月9日 · <em>September 9, 2026</em>
 </p>
 
-![尖峰國家公園之一](/assets/images/xinglv/pinnacle1.jpg)
+![尖峰國家公園之一](/assets/images/travels/pinnacle1.jpg)
 
-![尖峰國家公園之二](/assets/images/xinglv/pinnacle2.jpg)
+![尖峰國家公園之二](/assets/images/travels/pinnacle2.jpg)
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/xinglv/">← 返回行旅</a>
+  <a href="/travels/">← 返回行旅</a>
 </p>
