@@ -16,7 +16,7 @@ collections:
   # 詩稿
   # =====================================
 
-  - name: "shigao"
+  - name: "poetry"
     label: "詩稿"
     label_singular: "詩稿"
     folder: "_shigao"
@@ -137,7 +137,7 @@ collections:
           - label: "歷史"
             value: "history"
           - label: "隨筆"
-            value: "essay"
+            value: "essays"
 
       - label: "寫作日期"
         name: "date"
