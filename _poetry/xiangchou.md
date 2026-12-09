@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "鄉愁"
-permalink: /shigao/xiangchou/
+permalink: /poetry/xiangchou/
 author_profile: false
 classes: poetry-page
 ---
@@ -27,5 +27,5 @@ Homesickness is water-soft grace that lingers in the shade.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
