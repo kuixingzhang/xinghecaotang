@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "北美華醫2023年洛城年會有感"
-permalink: /shigao/beimeihuayi/
+permalink: /poetry/beimeihuayi/
 author_profile: false
 classes: poetry-page
 ---
@@ -43,5 +43,5 @@ Next spring begins where friendship starts.
 </div>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿</a>
+  <a href="/poetry/">← 返回詩稿</a>
 </p>
