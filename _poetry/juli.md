@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "距離"
-permalink: /shigao/juli/
+permalink: /poetry/juli/
 author_profile: false
 classes: poetry-page
 ---
@@ -51,5 +51,5 @@ No need to strive to earn Your grace,<br>
 One gentle glance lights all my days.<br>
 
 <p style="margin-top: 3rem; text-align: center;">
-  <a href="/shigao/">← 返回詩稿目錄</a>
+  <a href="/poetry/">← 返回詩稿目錄</a>
 </p>
