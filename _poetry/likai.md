@@ -1,8 +1,8 @@
 ---
 layout: single
 title: "你何曾離開過我"
+date: 2024-05-12
 permalink: /poetry/likai/
-author_profile: false
 classes: poetry-page
 ---
 
